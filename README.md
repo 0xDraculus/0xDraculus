@@ -1,7 +1,6 @@
 # 0xDraculus
 
-I build software that makes it easy to check the numbers. In NVR Watch, you can see which recorders contributed to a storage total. In Hudoor, you can trace an attendance calculation back to the original timestamps.
-
+Hi 
 ## Selected projects
 
 | [NVR Watch](https://github.com/0xDraculus/MEUC-NVR-Monitoring) | [Forma Home](https://github.com/0xDraculus/Forma) |
