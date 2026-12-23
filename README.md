@@ -3,7 +3,7 @@
 Hi 
 ## Selected projects
 
-| [NVR Watch](https://github.com/0xDraculus/MEUC-NVR-Monitoring) | [Forma Home](https://github.com/0xDraculus/Forma) |
+| [NVR Watch](https://github.com/0xDraculus/NVR-Monitoring) | [Forma Home](https://github.com/0xDraculus/Forma) |
 | :--- | :--- |
 | [![NVR Watch with simulated storage and equipment status](previews/nvr-watch.png)](previews/nvr-watch.png) | [![Forma Home with a workout plan and exercise library](previews/forma-home.png)](previews/forma-home.png) |
 | A dashboard for recorder storage, disk health and camera status. Its simulator shows how missing data and timeouts affect the totals. | A planner with 176 illustrated exercises, Arabic and English search, and optional sync between devices on home Wi-Fi. |
@@ -15,9 +15,9 @@ Hi
 
 A bilingual mobile app for medication and eye drop reminders. It keeps schedules and history on the device, with local notifications and CSV or PDF exports.
 
-### Hudoor · Private project
+### [Hudoor](https://github.com/0xDraculus/hudoor-attendance)
 
-An Arabic attendance dashboard that keeps raw events separate from shift calculations. Users can review an incomplete day and export the daily details and period summary in a single workbook.
+An Arabic attendance dashboard for ZKTeco terminals. Try the simulator without hardware, trace a late arrival back to the original punches and export daily records and period totals in one Excel workbook.
 
 ## What the tests cover
 
